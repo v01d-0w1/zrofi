@@ -1,0 +1,6 @@
+configuration {
+    show-icons: true;
+    display-run: "Run:";
+    transparency: "real";
+}
+@theme "z6.rasi"
