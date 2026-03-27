@@ -1,6 +1,1 @@
-configuration {
-    show-icons: true;
-    display-run: "Run:";
-    transparency: "real";
-}
-@theme "z6.rasi"
+/home/z6/themes/mono/z6.rasi
